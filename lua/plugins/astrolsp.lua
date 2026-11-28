@@ -102,6 +102,19 @@ return {
     on_attach = function(client, bufnr)
       -- this would disable semanticTokensProvider for all clients
       -- client.server_capabilities.semanticTokensProvider = nil
+
+      -- Typst: pin the nearest main.typ as the entry point, so included
+      -- chapters see the bibliography, labels and imports defined there.
+      if client.name == "tinymist" then
+        local root = vim.fs.root(bufnr, "main.typ")
+        if root then
+          client:exec_cmd({
+            title = "Pin main",
+            command = "tinymist.pinMain",
+            arguments = { vim.fs.joinpath(root, "main.typ") },
+          }, { bufnr = bufnr })
+        end
+      end
     end,
   },
 }
