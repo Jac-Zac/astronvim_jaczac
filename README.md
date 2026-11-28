@@ -1,6 +1,6 @@
 # AstroNvim Template
 
-**NOTE:** This is for AstroNvim v6+
+**Requires Neovim 0.12 or newer.** This configuration tracks AstroNvim v7.
 
 A template for getting started with [AstroNvim](https://github.com/AstroNvim/AstroNvim)
 
