@@ -18,12 +18,13 @@ return {
   -- Base pack with basedpyright, black and isort -> I will switch to ty instead of basedpyright
   -- { import = "astrocommunity.pack.python" },
   { import = "astrocommunity.pack.python.base" },
-  -- { import = "astrocommunity.pack.python.ty" },
-  { import = "astrocommunity.pack.python.basedpyright" },
+  { import = "astrocommunity.pack.python.ty" },
+  -- { import = "astrocommunity.pack.python.basedpyright" },
   { import = "astrocommunity.pack.python.black" },
   { import = "astrocommunity.pack.python.isort" },
 
   -- Additional plugins
+  { import = "astrocommunity.split-and-window.smart-splits-backend-tmux" },
   { import = "astrocommunity.colorscheme.catppuccin" },
   { import = "astrocommunity.colorscheme.nightfox-nvim" },
   { import = "astrocommunity.debugging.nvim-dap-virtual-text" },

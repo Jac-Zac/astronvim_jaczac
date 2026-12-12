@@ -268,6 +268,10 @@ return {
         -- enable multiple line comments too
         ["<Leader>c"] = { "gc", remap = true, desc = "Toggle comment" },
       },
+      x = {
+        ["J"] = { ":m '>+1<CR>gv=gv", desc = "Move selected lines down" },
+        ["K"] = { ":m '<-2<CR>gv=gv", desc = "Move selected lines up" },
+      },
     },
   },
 }
