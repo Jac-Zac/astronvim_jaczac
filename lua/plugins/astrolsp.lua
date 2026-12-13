@@ -48,6 +48,17 @@ return {
     -- client specific configuration can also go in `lsp/` in your configuration root (see `:h lsp-config`)
     config = {
       -- ["*"] = { capabilities = {} }, -- modify default LSP client settings such as capabilities
+      ty = {
+        settings = {
+          ty = {
+            configuration = {
+              analysis = {
+                ["return-type-inference"] = "always",
+              },
+            },
+          },
+        },
+      },
     },
     -- customize how language servers are attached
     handlers = {
