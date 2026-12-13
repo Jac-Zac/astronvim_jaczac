@@ -62,7 +62,6 @@ return {
     priority = 1000,
 
     init = function()
-      -- local colors = require("catppuccin.palettes").get_palette()
       local colors = require("nightfox.palette").load "nordfox"
       vim.api.nvim_set_hl(0, "SnacksDashboardHeader", { fg = colors.blue.base })
       vim.api.nvim_set_hl(0, "SnacksDashboardProject", { fg = colors.yellow.base })

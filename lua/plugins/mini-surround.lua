@@ -38,12 +38,4 @@ return {
       update_n_lines = prefix .. "n", -- Update `n_lines`
     },
   },
-  specs = {
-    {
-      "catppuccin",
-      optional = true,
-      ---@type CatppuccinOptions
-      opts = { integrations = { mini = true } },
-    },
-  },
 }

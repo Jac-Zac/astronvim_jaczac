@@ -25,7 +25,6 @@ return {
 
   -- Additional plugins
   { import = "astrocommunity.split-and-window.smart-splits-backend-tmux" },
-  { import = "astrocommunity.colorscheme.catppuccin" },
   { import = "astrocommunity.colorscheme.nightfox-nvim" },
   { import = "astrocommunity.debugging.nvim-dap-virtual-text" },
   { import = "astrocommunity.debugging.nvim-dap-repl-highlights" },
